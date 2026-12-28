@@ -55,3 +55,11 @@ test('excluir a conta apaga os dados', async () => {
   assert.equal((await vai(A, '/api/excluir', { senha: 'errada' })).s, 401); assert.equal((await vai(A, '/api/excluir', { senha: 'senha-bem-longa' })).s, 200);
   assert.ok(!JSON.stringify((await vai(B, '/api/dados')).d).includes(A.id));
 });
+test('/plan só abre para a administração', async () => {
+  const C = {}; await vai(C, '/api/criar', conta('Caio'));
+  assert.equal((await fetch(U + '/plan')).status, 401); assert.equal((await fetch(U + '/plan', { headers: { Cookie: C.c } })).status, 403); assert.equal((await vai(C, '/api/plan')).s, 403); assert.equal((await vai({}, '/api/plan')).s, 401);
+  const envia = (x, nome, b) => fetch(U + '/api/plan/' + nome, { method: 'PUT', headers: { 'Content-Type': 'application/octet-stream', Origin: U, Cookie: x.c }, body: b }).then((r) => r.status);
+  assert.equal(await envia(C, 'a.pdf', '%PDF-1'), 403); assert.equal(await envia(B, 'a.pdf', 'texto'), 400); assert.equal(await envia(B, 'a.html', '<b>'), 400); assert.equal(await envia(B, 'a.pdf', '%PDF-1'), 200); assert.equal(await envia(B, 'plano.json', '{"metas":[]}'), 200);
+  assert.equal((await fetch(U + '/plan/a.pdf')).status, 401); assert.equal((await fetch(U + '/plan/a.pdf', { headers: { Cookie: B.c } })).status, 200); assert.equal((await fetch(U + '/plan/plano.json', { headers: { Cookie: B.c } })).status, 404);
+  const d = (await vai(B, '/api/plan')).d; assert.equal(d.atual.contas, 2); assert.equal(d.documentos[0].nome, 'a.pdf'); assert.ok(d.serie.length); assert.deepEqual(d.plano.metas, []);
+});

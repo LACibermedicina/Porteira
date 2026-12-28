@@ -44,6 +44,10 @@ Depois abra **Actions > Publicar na VPS > Run workflow**. Escolha um dos dois ca
 - **Assistente de IA:** opcional. Preencha `ANTHROPIC_API_KEY` no `.env` da VPS e rode o instalador de novo. Cada conta faz até `IA_POR_DIA` perguntas; o custo é seu.
 - **Cópia de segurança:** `sudo bash deploy/copia.sh` grava em `/var/backups/porteira`.
 
+## Área interna (`/plan`)
+
+Só contas de administração abrem `https://porteira.m3d.pro/plan`: métricas ao vivo, metas, roadmap, simulador e documentos. A pasta `plan/` guarda a página e os manuais. Plano de negócios, roadmap e `plano.json` são internos, ficam fora deste repositório público e vão para a VPS pelo botão **Enviar** da própria página.
+
 ## Rodar no computador
 
 `npm start` e abra http://127.0.0.1:3000. Testes: `npm test`. Precisa de Node 22.13 ou mais novo.

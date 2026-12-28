@@ -3,3 +3,8 @@ dados/
 node_modules/
 *.db*
 .DS_Store
+# Documentos internos: o repositório é público. Vão para a VPS pelo botão Enviar de /plan.
+plan/interno/
+plan/plano.json
+plan/*Plano_de_Negocios*
+plan/*Roadmap*

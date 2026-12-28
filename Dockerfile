@@ -2,6 +2,7 @@ FROM node:24-alpine
 WORKDIR /app
 COPY package.json servidor.js ./
 COPY public ./public
+COPY plan ./plan
 RUN mkdir /dados && chown node:node /dados
 ENV ENDERECO=0.0.0.0 PORTA=3000 DADOS=/dados NODE_ENV=production
 USER node

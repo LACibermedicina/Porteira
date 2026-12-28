@@ -35,6 +35,7 @@ diz "Subindo o aplicativo"
 docker build -t porteira-aberta .
 docker rm -f porteira-aberta >/dev/null 2>&1 || true   # os dados ficam no volume porteira_dados
 docker run -d --name porteira-aberta --restart unless-stopped --init --env-file .env \
+  -e "VERSAO=$(git rev-parse --short HEAD 2>/dev/null || echo desconhecida)" \
   -p "127.0.0.1:$PORTA:3000" -v porteira_dados:/dados --read-only --tmpfs /tmp \
   --cap-drop ALL --security-opt no-new-privileges:true --memory 512m porteira-aberta >/dev/null
 for i in $(seq 1 30); do curl -fsS --noproxy "*" "http://127.0.0.1:$PORTA/saude" >/dev/null 2>&1 && break; [ "$i" = 30 ] && { docker logs --tail 40 porteira-aberta; para "o aplicativo não respondeu."; }; sleep 1; done
@@ -67,7 +68,7 @@ escutas(){ # $1 = porta, $2 = complemento
 }
 escreve(){ # $1 = 1 com HTTPS
   local loc="
-    client_max_body_size 1m;
+    client_max_body_size 21m;
     location / {
         proxy_pass http://127.0.0.1:$PORTA;
         proxy_http_version 1.1;
