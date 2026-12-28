@@ -6,10 +6,13 @@ set -Eeuo pipefail
 DOMINIO="${DOMINIO:-porteira.m3d.pro}"; PORTA_INICIAL="${PORTA_INICIAL:-3100}"; EMAIL="${EMAIL:-}"
 cd "$(dirname "$0")/.."
 diz(){ printf '\n==> %s\n' "$*"; }; para(){ printf '\nPAROU: %s\n' "$*" >&2; exit 1; }
+trap 'printf "\nPAROU: erro na linha %s, no comando: %s\n" "$LINENO" "$BASH_COMMAND" >&2' ERR
 [ "$(id -u)" = 0 ] || para "rode com sudo."
 [[ "$DOMINIO" =~ ^[a-z0-9.-]+$ ]] || para "domínio inválido."
 [[ "$PORTA_INICIAL" =~ ^[0-9]+$ ]] && [ "$PORTA_INICIAL" -gt 1000 ] || para "PORTA_INICIAL precisa ser maior que 1000."
-command -v docker >/dev/null && docker compose version >/dev/null 2>&1 || para "falta o Docker com o plugin compose: https://docs.docker.com/engine/install/"
+command -v docker >/dev/null || para "falta o Docker: https://docs.docker.com/engine/install/"
+docker info >/dev/null 2>&1 || para "o Docker está instalado, mas não está rodando. Tente: sudo systemctl start docker"
+command -v curl >/dev/null || para "falta o curl. Instale com: sudo apt-get install -y curl"
 command -v ss >/dev/null || para "falta o comando ss (pacote iproute2)."
 ocupada(){ [ -n "$(ss -Hltn "sport = :$1")" ]; }
 
@@ -29,8 +32,12 @@ diz "Porta local: $PORTA"
 
 # 2. Aplicativo
 diz "Subindo o aplicativo"
-docker compose up -d --build
-for i in $(seq 1 30); do curl -fsS --noproxy "*" "http://127.0.0.1:$PORTA/saude" >/dev/null 2>&1 && break; [ "$i" = 30 ] && { docker compose logs --tail 40; para "o aplicativo não respondeu."; }; sleep 1; done
+docker build -t porteira-aberta .
+docker rm -f porteira-aberta >/dev/null 2>&1 || true   # os dados ficam no volume porteira_dados
+docker run -d --name porteira-aberta --restart unless-stopped --init --env-file .env \
+  -p "127.0.0.1:$PORTA:3000" -v porteira_dados:/dados --read-only --tmpfs /tmp \
+  --cap-drop ALL --security-opt no-new-privileges:true --memory 512m porteira-aberta >/dev/null
+for i in $(seq 1 30); do curl -fsS --noproxy "*" "http://127.0.0.1:$PORTA/saude" >/dev/null 2>&1 && break; [ "$i" = 30 ] && { docker logs --tail 40 porteira-aberta; para "o aplicativo não respondeu."; }; sleep 1; done
 echo "Aplicativo respondendo."
 
 # 3. Proxy reverso
@@ -46,6 +53,18 @@ if [ -d /etc/nginx/sites-available ]; then ARQ=/etc/nginx/sites-available/$DOMIN
 OUTRO="$(grep -RlsE "server_name[^;]*[[:space:]]${DOMINIO//./\\.}([[:space:]]|;)" /etc/nginx/sites-enabled /etc/nginx/conf.d 2>/dev/null | grep -vxF -e "$ARQ" -e "$LIGA" || true)"
 [ -z "$OUTRO" ] || para "$DOMINIO já está configurado em: $OUTRO. Não alterei esse arquivo."
 CERT=/etc/letsencrypt/live/$DOMINIO
+# Escuta nos mesmos endereços que os outros sites. Se eles usam um IP fixo ("listen 1.2.3.4:80"),
+# um "listen 80" comum nunca seria escolhido pelo Nginx e poderia nem abrir.
+ESCUTAS="$(nginx -T 2>/dev/null | awk -v meu="# configuration file $ARQ:" -v liga="# configuration file $LIGA:" '/^# configuration file /{fora=($0==meu||$0==liga);next} !fora{sub(/#.*/,""); print}' | grep -oE '(^|[[:space:];{])listen[[:space:]]+[^[:space:];]+' | awk '{print $NF}' | sort -u || true)"
+escutas(){ # $1 = porta, $2 = complemento
+  local e achou=""; for e in $ESCUTAS; do
+    case "$e" in "$1"|"*:$1"|"0.0.0.0:$1") e="$1";; *":$1") ;; *) continue;; esac
+    [[ "$e" == 127.* || "$e" == localhost:* || "$e" == "[::1]:"* ]] && continue
+    case " $achou " in *" $e "*) continue;; esac
+    achou="$achou $e"; echo "    listen $e$2;"
+  done
+  [ -n "$achou" ] || { echo "    listen $1$2;"; [ ! -s /proc/net/if_inet6 ] || echo "    listen [::]:$1$2;"; }
+}
 escreve(){ # $1 = 1 com HTTPS
   local loc="
     client_max_body_size 1m;
@@ -65,12 +84,11 @@ escreve(){ # $1 = 1 com HTTPS
         proxy_buffering off;
         proxy_read_timeout 1h;
     }"
-  local v6=""; [ -s /proc/net/if_inet6 ] && v6=1
   { echo "# Gerado por deploy/instalar.sh"
-    echo "server {"; echo "    listen 80;"; [ -z "$v6" ] || echo "    listen [::]:80;"; echo "    server_name $DOMINIO;"
+    echo "server {"; escutas 80 ""; echo "    server_name $DOMINIO;"
     echo "    location ^~ /.well-known/acme-challenge/ { root /var/www/porteira-acme; }"
     if [ "$1" = 1 ]; then echo "    location / { return 301 https://\$host\$request_uri; }"; echo "}"
-      echo "server {"; echo "    listen 443 ssl;"; [ -z "$v6" ] || echo "    listen [::]:443 ssl;"; echo "    server_name $DOMINIO;"
+      echo "server {"; escutas 443 " ssl"; echo "    server_name $DOMINIO;"
       echo "    ssl_certificate $CERT/fullchain.pem;"; echo "    ssl_certificate_key $CERT/privkey.pem;"; echo "    ssl_protocols TLSv1.2 TLSv1.3;"; echo "    gzip on; gzip_types text/css text/javascript application/json;"
       echo "$loc"; echo "}"
     else echo "    location / { return 503; }"; echo "}"; fi
@@ -95,6 +113,8 @@ if [ ! -f "$CERT/fullchain.pem" ]; then
     || para "não saiu o certificado. Confira se $DOMINIO aponta para o IP desta VPS e se as portas 80 e 443 estão abertas no firewall. Depois rode de novo."
 fi
 aplica 1
-curl -fsS --noproxy "*" --resolve "$DOMINIO:443:127.0.0.1" "https://$DOMINIO/saude" >/dev/null || para "o Nginx não chegou ao aplicativo."
+IPT="$(escutas 443 "" | sed -nE 's/^ *listen ([0-9.]+):443;$/\1/p' | head -1)"; IPT="${IPT:-127.0.0.1}"
+sleep 1
+curl -fsS --noproxy "*" --resolve "$DOMINIO:443:$IPT" "https://$DOMINIO/saude" >/dev/null || para "o Nginx recarregou, mas $DOMINIO ainda não chega ao aplicativo. Veja: sudo tail -20 /var/log/nginx/error.log"
 diz "No ar: https://$DOMINIO (porta local $PORTA)"
 echo "Crie sua conta no site e depois rode: sudo docker exec porteira-aberta node servidor.js admin SEU_EMAIL"

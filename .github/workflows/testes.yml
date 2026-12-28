@@ -11,4 +11,9 @@ jobs:
         with: { node-version: 24 }
       - run: npm test
       - run: bash -n deploy/instalar.sh deploy/copia.sh
-      - run: docker build -t porteira-aberta .
+      - name: Montar e subir como na VPS
+        run: |
+          docker build -t porteira-aberta .
+          cp .env.exemplo .env
+          docker run -d --name porteira-aberta --init --env-file .env -p 127.0.0.1:3100:3000 -v porteira_dados:/dados --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges:true --memory 512m porteira-aberta
+          for i in $(seq 20); do curl -fsS http://127.0.0.1:3100/saude && exit 0; sleep 1; done; docker logs porteira-aberta; exit 1

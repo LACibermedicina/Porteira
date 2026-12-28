@@ -9,7 +9,7 @@ Agenda, mapa e gestão de eventos rurais em todos os municípios do Brasil. Ende
 ## Antes de instalar
 
 1. No DNS de `m3d.pro`, crie um registro **A**: nome `porteira`, valor o IP da VPS.
-2. A VPS precisa de Docker com o plugin compose e das portas 80 e 443 abertas.
+2. A VPS precisa de Docker e das portas 80 e 443 abertas.
 
 ## Instalar pelo terminal da VPS
 
