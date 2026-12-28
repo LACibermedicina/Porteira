@@ -1,0 +1,19 @@
+name: porteira
+services:
+  app:
+    build: .
+    image: porteira-aberta
+    container_name: porteira-aberta
+    restart: unless-stopped
+    init: true
+    env_file: .env
+    # Só a própria VPS alcança esta porta; o público entra pelo proxy reverso.
+    ports: ["127.0.0.1:${PORTA_LOCAL:?defina PORTA_LOCAL no .env}:3000"]
+    volumes: ["dados:/dados"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+volumes:
+  dados:

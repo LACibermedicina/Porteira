@@ -1,0 +1,9 @@
+{
+  "name": "porteira-aberta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agenda, mapa e gestão de eventos rurais do Brasil",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node servidor.js", "test": "node --test teste/*.test.js" }
+}

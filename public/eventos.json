@@ -1,0 +1,2006 @@
+{
+ "verificado": "2026-12-28",
+ "eventos": [
+  {
+   "id": "festa-uva-jundiai",
+   "nome": "Festa da Uva de Jundiaí",
+   "tipo": "festa",
+   "mun": 3525904,
+   "ini": "2027-01-14",
+   "fim": "2027-02-07",
+   "local": "Parque Comendador Antônio Carbonari (Parque da Uva)",
+   "desc": "Festa em fins de semana seguidos, dedicada à cultura, à gastronomia e à produção rural do município.",
+   "preco": 0,
+   "conf": true,
+   "fonte": "https://www.acidadeon.com/campinas/lazer-e-cultura/festa-da-uva-ja-tem-data-marcada-veja-quando-sera-o-evento/",
+   "dias": [
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07"
+   ]
+  },
+  {
+   "id": "show-rural-coopavel",
+   "nome": "Show Rural Coopavel",
+   "tipo": "feira",
+   "mun": 4104808,
+   "ini": "2027-02-01",
+   "fim": "2027-02-05",
+   "local": "Rodovia BR-277, km 577",
+   "desc": "39ª edição da feira da cooperativa Coopavel, com cerca de 600 expositores de máquinas, insumos e tecnologia para o campo.",
+   "preco": 0,
+   "conf": true,
+   "fonte": "https://feedfood.com.br/show-rural-coopavel-prepara-edicao-de-2027-com-600-expositores/",
+   "site": "https://showrural.com.br/",
+   "org": [
+    "coopavel"
+   ]
+  },
+  {
+   "id": "festa-uva-vinhedo",
+   "nome": "Festa da Uva e do Vinho de Vinhedo",
+   "tipo": "festa",
+   "mun": 3556701,
+   "ini": "2027-02-26",
+   "fim": "2027-03-14",
+   "local": "",
+   "desc": "63ª Festa da Uva e 15ª Festa do Vinho, em três fins de semana entre fevereiro e março.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://portalhortolandia.com.br/cultura-e-lazer/eventos/festa-da-uva-2-231892/",
+   "dias": [
+    "2027-02-26",
+    "2027-02-27",
+    "2027-02-28",
+    "2027-03-04",
+    "2027-03-05",
+    "2027-03-06",
+    "2027-03-07",
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-14"
+   ]
+  },
+  {
+   "id": "expodireto-cotrijal",
+   "nome": "Expodireto Cotrijal",
+   "tipo": "feira",
+   "mun": 4312658,
+   "ini": "2027-03-08",
+   "fim": "2027-03-12",
+   "local": "",
+   "desc": "Feira agrícola da cooperativa Cotrijal, no norte gaúcho.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "cotrijal"
+   ]
+  },
+  {
+   "id": "tecnoagro",
+   "nome": "TecnoAgro",
+   "tipo": "feira",
+   "mun": 5002951,
+   "ini": "2027-03-16",
+   "fim": "2027-03-18",
+   "local": "Fundação Chapadão",
+   "desc": "Feira de tecnologia agrícola realizada na Fundação Chapadão.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/"
+  },
+  {
+   "id": "show-safra",
+   "nome": "Show Safra Mato Grosso",
+   "tipo": "feira",
+   "mun": 5105259,
+   "ini": "2027-03-22",
+   "fim": "2027-03-25",
+   "local": "",
+   "desc": "Feira de tecnologia e negócios para a produção de grãos no médio-norte mato-grossense.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "fund-rio-verde"
+   ]
+  },
+  {
+   "id": "expopin",
+   "nome": "Expopin",
+   "tipo": "expo",
+   "mun": 1303403,
+   "ini": "2027-03-31",
+   "fim": "2027-04-04",
+   "local": "",
+   "desc": "39ª exposição agropecuária de Parintins, no Baixo Amazonas. A data desta edição foi remarcada.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/"
+  },
+  {
+   "id": "tecnoshow-comigo",
+   "nome": "Tecnoshow Comigo",
+   "tipo": "feira",
+   "mun": 5218805,
+   "ini": "2027-04-05",
+   "fim": "2027-04-09",
+   "local": "",
+   "desc": "Feira de tecnologia rural da cooperativa Comigo.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "comigo"
+   ]
+  },
+  {
+   "id": "fruit-attraction",
+   "nome": "Fruit Attraction São Paulo",
+   "tipo": "feira",
+   "mun": 3550308,
+   "ini": "2027-04-06",
+   "fim": "2027-04-08",
+   "local": "",
+   "desc": "Feira de negócios do setor de frutas e hortaliças.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.nfeiras.com/agricola/brasil/",
+   "org": [
+    "fiera",
+    "ifema"
+   ]
+  },
+  {
+   "id": "expolondrina",
+   "nome": "ExpoLondrina",
+   "tipo": "expo",
+   "mun": 4113700,
+   "ini": "2027-04-09",
+   "fim": "2027-04-18",
+   "local": "Parque de Exposições Governador Ney Braga",
+   "desc": "Exposição agropecuária da Sociedade Rural do Paraná, com negócios, tecnologia, gastronomia e shows.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://portalradar.com.br/agenda/expolondrina-2027/",
+   "org": [
+    "srp"
+   ]
+  },
+  {
+   "id": "femec",
+   "nome": "Femec",
+   "tipo": "feira",
+   "mun": 3170206,
+   "ini": "2027-04-12",
+   "fim": "2027-04-16",
+   "local": "",
+   "desc": "Feira do agronegócio mineiro, no Triângulo.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "sru"
+   ]
+  },
+  {
+   "id": "milk-experience",
+   "nome": "Milk Experience",
+   "tipo": "congresso",
+   "mun": 2611606,
+   "ini": "2027-04-14",
+   "fim": "2027-04-15",
+   "local": "",
+   "desc": "Encontro da cadeia do leite.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/"
+  },
+  {
+   "id": "expozebu",
+   "nome": "ExpoZebu",
+   "tipo": "expo",
+   "mun": 3170107,
+   "ini": "2027-04-24",
+   "fim": "2027-05-02",
+   "local": "",
+   "desc": "Exposição de raças zebuínas em Uberaba.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "abcz"
+   ]
+  },
+  {
+   "id": "agrishow",
+   "nome": "Agrishow",
+   "tipo": "feira",
+   "mun": 3543402,
+   "ini": "2027-04-26",
+   "fim": "2027-04-30",
+   "local": "Rodovia Prefeito Antônio Duarte Nogueira, km 321",
+   "desc": "Feira de tecnologia agrícola, com visitação das 8h às 18h.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "site": "https://www.agrishow.com.br/",
+   "org": [
+    "informa"
+   ]
+  },
+  {
+   "id": "fenagra",
+   "nome": "Fenagra",
+   "tipo": "feira",
+   "mun": 3550308,
+   "ini": "2027-05-11",
+   "fim": "2027-05-13",
+   "local": "Anhembi",
+   "desc": "Feira do agronegócio no Anhembi.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.nfeiras.com/agricola/brasil/"
+  },
+  {
+   "id": "agrobrasilia",
+   "nome": "AgroBrasília",
+   "tipo": "feira",
+   "mun": 5300108,
+   "ini": "2027-05-18",
+   "fim": "2027-05-21",
+   "local": "Parque Tecnológico Ivaldo Cenci (PAD-DF)",
+   "desc": "Feira de tecnologia e negócios agropecuários do Planalto Central.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "coopa-df"
+   ]
+  },
+  {
+   "id": "fenamilho",
+   "nome": "Fenamilho",
+   "tipo": "festa",
+   "mun": 3148004,
+   "ini": "2027-05-21",
+   "fim": "2027-05-30",
+   "local": "",
+   "desc": "Festa Nacional do Milho, com shows, rodeio e eleição da Rainha Nacional do Milho. Rodeio Show em 22 e 23 de maio e Rodeio Fenamilho de 27 a 30.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/festas-tipicas/atracoes-e-ingressos-fenamilho-2027/",
+   "org": [
+    "sprpm"
+   ]
+  },
+  {
+   "id": "bahia-farm-show",
+   "nome": "Bahia Farm Show",
+   "tipo": "feira",
+   "mun": 2919553,
+   "ini": "2027-06-07",
+   "fim": "2027-06-12",
+   "local": "",
+   "desc": "21ª edição da feira de tecnologia agrícola do oeste baiano.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://bahiafarmshow.com.br/",
+   "site": "https://bahiafarmshow.com.br/",
+   "org": [
+    "aiba"
+   ]
+  },
+  {
+   "id": "congresso-andav",
+   "nome": "Congresso Andav",
+   "tipo": "congresso",
+   "mun": 3550308,
+   "ini": "2027-08-03",
+   "fim": "2027-08-05",
+   "local": "Transamérica Expo Center",
+   "desc": "Congresso da distribuição de insumos agropecuários.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.nfeiras.com/agricola/brasil/"
+  },
+  {
+   "id": "fenasucro",
+   "nome": "Fenasucro & Agrocana",
+   "tipo": "feira",
+   "mun": 3551702,
+   "ini": "2027-08-10",
+   "fim": "2027-08-13",
+   "local": "",
+   "desc": "Feira da cadeia da cana, do açúcar e da bioenergia.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.nfeiras.com/agricola/brasil/",
+   "org": [
+    "rx"
+   ]
+  },
+  {
+   "id": "barretos",
+   "nome": "Festa do Peão de Barretos",
+   "tipo": "rodeio",
+   "mun": 3505500,
+   "ini": "2027-08-19",
+   "fim": "2027-08-29",
+   "local": "Parque do Peão",
+   "desc": "72ª edição, organizada por Os Independentes, com Chitãozinho & Xororó como embaixadores.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.itatiaia.com.br/agro/festa-do-peao-de-barretos-atrai-1-milhao-de-visitas-com-presenca-de-todos-os-estados-do-pais/",
+   "org": [
+    "independentes"
+   ]
+  },
+  {
+   "id": "expointer",
+   "nome": "Expointer",
+   "tipo": "expo",
+   "mun": 4307708,
+   "ini": "2027-08-28",
+   "fim": "2027-09-05",
+   "local": "Parque de Exposições Assis Brasil",
+   "desc": "Exposição agropecuária gaúcha.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/",
+   "org": [
+    "seapi"
+   ]
+  },
+  {
+   "id": "rodeio-capitao",
+   "nome": "22º Rodeio Crioulo Estadual de Capitão",
+   "tipo": "rodeio",
+   "mun": 4304697,
+   "ini": "2027-01-08",
+   "fim": "2027-01-10",
+   "local": "",
+   "desc": "Rodeio crioulo, com provas de laço e tradição gaúcha.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-santa-cruz-rio-pardo",
+   "nome": "31ª Festa do Peão de Santa Cruz do Rio Pardo",
+   "tipo": "rodeio",
+   "mun": 3546405,
+   "ini": "2027-01-14",
+   "fim": "2027-01-17",
+   "local": "",
+   "desc": "Rodeio e festa com programação de arena e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "rodeio-gaspar",
+   "nome": "22º Rodeio Estadual de Campeões de Santa Catarina",
+   "tipo": "rodeio",
+   "mun": 4205902,
+   "ini": "2027-01-20",
+   "fim": "2027-01-24",
+   "local": "",
+   "desc": "Rodeio estadual de campeões.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "rodeio-arambare",
+   "nome": "Rodeio Crioulo de Verão de Arambaré",
+   "tipo": "rodeio",
+   "mun": 4300851,
+   "ini": "2027-01-22",
+   "fim": "2027-01-24",
+   "local": "",
+   "desc": "Rodeio crioulo, com provas de laço e tradição gaúcha.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "rodeio-gramado",
+   "nome": "47º Rodeio Crioulo Nacional de Gramado",
+   "tipo": "rodeio",
+   "mun": 4309100,
+   "ini": "2027-02-11",
+   "fim": "2027-02-14",
+   "local": "",
+   "desc": "Com o 4º Rodeio Crioulo Internacional na mesma data.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "rodeio-tavares",
+   "nome": "4º Rodeio Crioulo Nacional de Tavares",
+   "tipo": "rodeio",
+   "mun": 4321352,
+   "ini": "2027-02-25",
+   "fim": "2027-02-28",
+   "local": "",
+   "desc": "Rodeio crioulo, com provas de laço e tradição gaúcha.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-colorado",
+   "nome": "51ª Festa do Peão de Colorado",
+   "tipo": "rodeio",
+   "mun": 4105904,
+   "ini": "2027-03-12",
+   "fim": "2027-03-21",
+   "local": "",
+   "desc": "Seis noites no Parque de Rodeios Benedito Ignácio Ribeiro.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "rodeio-xangri-la",
+   "nome": "14º Rodeio Crioulo de Xangri-lá",
+   "tipo": "rodeio",
+   "mun": 4323804,
+   "ini": "2027-03-31",
+   "fim": "2027-04-04",
+   "local": "",
+   "desc": "Com o 3º Rodeio Internacional na mesma data.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-monte-siao",
+   "nome": "40ª Festa do Peão de Monte Sião",
+   "tipo": "rodeio",
+   "mun": 3143401,
+   "ini": "2027-04-01",
+   "fim": "2027-04-03",
+   "local": "",
+   "desc": "Rodeio e festa com programação de arena e shows.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-palmital",
+   "nome": "33ª Festa do Peão e 31ª FAPIP de Palmital",
+   "tipo": "rodeio",
+   "mun": 3535309,
+   "ini": "2027-04-15",
+   "fim": "2027-04-18",
+   "local": "",
+   "desc": "Rodeio profissional e provas equestres.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "ribeirao-rodeo-music",
+   "nome": "Ribeirão Rodeo Music",
+   "tipo": "rodeio",
+   "mun": 3543402,
+   "ini": "2027-04-30",
+   "fim": "2027-05-08",
+   "local": "",
+   "desc": "21ª edição do festival de rodeio e música sertaneja.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-hortolandia",
+   "nome": "Festa do Peão de Hortolândia",
+   "tipo": "rodeio",
+   "mun": 3519071,
+   "ini": "2027-05-14",
+   "fim": "2027-05-23",
+   "local": "",
+   "desc": "Rodeio e festa com programação de arena e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-americana",
+   "nome": "Festa do Peão de Americana",
+   "tipo": "rodeio",
+   "mun": 3501608,
+   "ini": "2027-06-04",
+   "fim": "2027-06-13",
+   "local": "",
+   "desc": "39ª edição, em dois fins de semana. Fontes mais antigas ainda citam 11 a 20 de junho; confirme no site da festa.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html",
+   "dias": [
+    "2027-06-04",
+    "2027-06-05",
+    "2027-06-06",
+    "2027-06-11",
+    "2027-06-12",
+    "2027-06-13"
+   ],
+   "org": [
+    "cca"
+   ]
+  },
+  {
+   "id": "pedro-leopoldo",
+   "nome": "Pedro Leopoldo Rodeio Show",
+   "tipo": "rodeio",
+   "mun": 3149309,
+   "ini": "2027-06-04",
+   "fim": "2027-06-12",
+   "local": "",
+   "desc": "Rodeio e festa com programação de arena e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html",
+   "dias": [
+    "2027-06-04",
+    "2027-06-05",
+    "2027-06-11",
+    "2027-06-12"
+   ]
+  },
+  {
+   "id": "expo-rio-verde",
+   "nome": "Expo Rio Verde",
+   "tipo": "rodeio",
+   "mun": 5218805,
+   "ini": "2027-07-01",
+   "fim": "2027-07-11",
+   "local": "",
+   "desc": "Exposição com rodeio e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "rio-preto-country-bulls",
+   "nome": "Rio Preto Country Bulls",
+   "tipo": "rodeio",
+   "mun": 3549805,
+   "ini": "2027-07-08",
+   "fim": "2027-07-11",
+   "local": "",
+   "desc": "Rodeio e festa com programação de arena e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "monsenhor-paulo",
+   "nome": "Rodeio de Monsenhor Paulo",
+   "tipo": "rodeio",
+   "mun": 3142601,
+   "ini": "2027-07-08",
+   "fim": "2027-07-10",
+   "local": "",
+   "desc": "Edição de 30 anos.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "peao-tabapua",
+   "nome": "53ª Festa do Peão de Tabapuã",
+   "tipo": "rodeio",
+   "mun": 3552601,
+   "ini": "2027-07-15",
+   "fim": "2027-07-18",
+   "local": "",
+   "desc": "Rodeio e festa com programação de arena e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "expoipora",
+   "nome": "40ª ExpoIporá e 5ª Feira do Agronegócio",
+   "tipo": "rodeio",
+   "mun": 5210208,
+   "ini": "2027-07-24",
+   "fim": "2027-07-31",
+   "local": "",
+   "desc": "Exposição, rodeio e feira de negócios.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "id": "jaguariuna",
+   "nome": "Jaguariúna Rodeo Festival",
+   "tipo": "rodeio",
+   "mun": 3524709,
+   "ini": "2027-09-17",
+   "fim": "2027-09-25",
+   "local": "",
+   "desc": "38ª edição, em quatro noites de rodeio e shows, com o tema Made In Jaguá.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://radarcountry.com.br/",
+   "dias": [
+    "2027-09-17",
+    "2027-09-18",
+    "2027-09-24",
+    "2027-09-25"
+   ]
+  },
+  {
+   "id": "vaq-taele-barbosa",
+   "nome": "Vaquejada Parque Taele Barbosa",
+   "tipo": "vaquejada",
+   "mun": 2613503,
+   "ini": "2027-01-01",
+   "fim": "2027-01-04",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-toritama",
+   "nome": "1ª etapa do Campeonato Pernambucano de Vaquejada",
+   "tipo": "vaquejada",
+   "mun": 2615409,
+   "ini": "2027-01-07",
+   "fim": "2027-01-10",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-parque-jw",
+   "nome": "Vaquejada Parque JW",
+   "tipo": "vaquejada",
+   "mun": 2918407,
+   "ini": "2027-01-12",
+   "fim": "2027-01-17",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-aveloz",
+   "nome": "Vaquejada Parque Aveloz",
+   "tipo": "vaquejada",
+   "mun": 2613008,
+   "ini": "2027-01-13",
+   "fim": "2027-01-17",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-paulo-almeida",
+   "nome": "Vaquejada Parque Paulo Almeida",
+   "tipo": "vaquejada",
+   "mun": 2908606,
+   "ini": "2027-01-13",
+   "fim": "2027-01-17",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-brasil-light",
+   "nome": "Vaquejada Brasil Light",
+   "tipo": "vaquejada",
+   "mun": 3108602,
+   "ini": "2027-01-14",
+   "fim": "2027-01-17",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-kibebi",
+   "nome": "Vaquejada Kibebi Park Show",
+   "tipo": "vaquejada",
+   "mun": 2608008,
+   "ini": "2027-01-20",
+   "fim": "2027-01-24",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-sume",
+   "nome": "Vaquejada Vila Cowtry",
+   "tipo": "vaquejada",
+   "mun": 2516300,
+   "ini": "2027-01-27",
+   "fim": "2027-01-31",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "vaq-gilton",
+   "nome": "Vaquejada Parque Gilton Guimarães",
+   "tipo": "vaquejada",
+   "mun": 2910602,
+   "ini": "2027-01-27",
+   "fim": "2027-01-31",
+   "local": "",
+   "desc": "Vaquejada com senhas vendidas antecipadamente.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.suasenha.com.br/"
+  },
+  {
+   "id": "cnv-1",
+   "nome": "Circuito Nacional de Vaquejada, 1ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2803500,
+   "ini": "2027-02-16",
+   "fim": "2027-02-21",
+   "local": "Parque das Palmeiras",
+   "desc": "Etapa 1 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-2",
+   "nome": "Circuito Nacional de Vaquejada, 2ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2301000,
+   "ini": "2027-03-16",
+   "fim": "2027-03-21",
+   "local": "Clube do Vaqueiro",
+   "desc": "Etapa 2 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-3",
+   "nome": "Circuito Nacional de Vaquejada, 3ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2407104,
+   "ini": "2027-03-30",
+   "fim": "2027-04-04",
+   "local": "Parque Otaviano Pessoa",
+   "desc": "Etapa 3 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-4",
+   "nome": "Circuito Nacional de Vaquejada, 4ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2615003,
+   "ini": "2027-04-06",
+   "fim": "2027-04-11",
+   "local": "Parque Araguaia",
+   "desc": "Etapa 4 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-5",
+   "nome": "Circuito Nacional de Vaquejada, 5ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2610301,
+   "ini": "2027-04-13",
+   "fim": "2027-04-18",
+   "local": "Arena Paraná",
+   "desc": "Etapa 5 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-6",
+   "nome": "Circuito Nacional de Vaquejada, 6ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2104552,
+   "ini": "2027-05-11",
+   "fim": "2027-05-16",
+   "local": "Arena São Pedro",
+   "desc": "Etapa 6 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-7",
+   "nome": "Circuito Nacional de Vaquejada, 7ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2611101,
+   "ini": "2027-05-25",
+   "fim": "2027-05-30",
+   "local": "Parque Geraldo Estrela",
+   "desc": "Etapa 7 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-8",
+   "nome": "Circuito Nacional de Vaquejada, 8ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2904852,
+   "ini": "2027-06-01",
+   "fim": "2027-06-06",
+   "local": "Arena São Francisco",
+   "desc": "Etapa 8 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-9",
+   "nome": "Circuito Nacional de Vaquejada, 9ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2516201,
+   "ini": "2027-07-20",
+   "fim": "2027-07-25",
+   "local": "Parque Genésio Araújo",
+   "desc": "Etapa 9 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-10",
+   "nome": "Circuito Nacional de Vaquejada, 10ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2605806,
+   "ini": "2027-07-27",
+   "fim": "2027-08-01",
+   "local": "Parque Boi Nelore",
+   "desc": "Etapa 10 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-11",
+   "nome": "Circuito Nacional de Vaquejada, 11ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2601904,
+   "ini": "2027-08-10",
+   "fim": "2027-08-15",
+   "local": "Parque Rufina Borba",
+   "desc": "Etapa 11 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-12",
+   "nome": "Circuito Nacional de Vaquejada, 12ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2803500,
+   "ini": "2027-08-24",
+   "fim": "2027-08-29",
+   "local": "Parque Zezé Rocha",
+   "desc": "Etapa 12 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-13",
+   "nome": "Circuito Nacional de Vaquejada, 13ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2930501,
+   "ini": "2027-08-31",
+   "fim": "2027-09-05",
+   "local": "Parque Maria do Carmo",
+   "desc": "Etapa 13 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-14",
+   "nome": "Circuito Nacional de Vaquejada, 14ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2614501,
+   "ini": "2027-09-14",
+   "fim": "2027-09-19",
+   "local": "Parque J Galdino",
+   "desc": "Etapa 14 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-15",
+   "nome": "Circuito Nacional de Vaquejada, 15ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2606002,
+   "ini": "2027-10-26",
+   "fim": "2027-10-31",
+   "local": "Parque Acauã (Holland Show)",
+   "desc": "Etapa 15 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "cnv-16",
+   "nome": "Circuito Nacional de Vaquejada, 16ª etapa",
+   "tipo": "vaquejada",
+   "mun": 2604106,
+   "ini": "2027-11-02",
+   "fim": "2027-11-07",
+   "local": "Parque Fernando Lucena",
+   "desc": "Etapa 16 de 16 da temporada 2027 do circuito. A final está marcada para 11 e 12 de novembro, em local a anunciar.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "org": [
+    "cnv"
+   ]
+  },
+  {
+   "id": "abqm-vaquejada",
+   "nome": "Congresso Brasileiro e Derby de Vaquejada da ABQM",
+   "tipo": "vaquejada",
+   "mun": 2601904,
+   "ini": "2027-03-10",
+   "fim": "2027-03-14",
+   "local": "Parque Rufina Borba",
+   "desc": "17º Congresso Brasileiro, 17º Derby e 10ª Copa dos Campeões de Vaquejada do cavalo Quarto de Milha.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://cavalus.com.br/modalidades/vaquejada/vaquejada-calendario-abqm/",
+   "org": [
+    "abqm"
+   ]
+  },
+  {
+   "id": "sealba-show",
+   "nome": "Sealba Show",
+   "tipo": "feira",
+   "mun": 2802908,
+   "ini": "2027-01-27",
+   "fim": "2027-01-30",
+   "local": "Parque Cunha Menezes",
+   "desc": "Feira agrícola da região que une Sergipe, Alagoas e Bahia.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://sealbashow.com.br/mapa-do-evento/",
+   "site": "https://sealbashow.com.br/",
+   "org": [
+    "faese"
+   ]
+  },
+  {
+   "id": "itaipu-rural-show",
+   "nome": "Itaipu Rural Show",
+   "tipo": "feira",
+   "mun": 4212908,
+   "ini": "2027-02-17",
+   "fim": "2027-02-20",
+   "local": "Parque de Difusão de Tecnologias Itaipu, BR-282",
+   "desc": "28ª edição, com cerca de 360 expositores.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://ndmais.com.br/video/itaipu-rural-show-2027-tera-foco-em-tecnologia-e-inovacao-no-agro/",
+   "site": "https://itaipururalshow.com.br/",
+   "org": [
+    "cooperitaipu"
+   ]
+  },
+  {
+   "id": "cotricampo",
+   "nome": "ExpoAgro Cotricampo",
+   "tipo": "feira",
+   "mun": 4304002,
+   "ini": "2027-02-24",
+   "fim": "2027-02-27",
+   "local": "",
+   "desc": "Feira agrícola no noroeste gaúcho.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://mapadasfeiras.com.br/feiras/agronegocio",
+   "org": [
+    "cotricampo-org"
+   ]
+  },
+  {
+   "id": "femagri",
+   "nome": "Femagri",
+   "tipo": "feira",
+   "mun": 3128709,
+   "ini": "2027-03-17",
+   "fim": "2027-03-19",
+   "local": "",
+   "desc": "Feira de máquinas, implementos e insumos agrícolas.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://www.feirasindustriais.com.br/noticias?start=400"
+  },
+  {
+   "id": "expoagro-afubra",
+   "nome": "Expoagro Afubra",
+   "tipo": "familiar",
+   "mun": 4315701,
+   "ini": "2027-03-22",
+   "fim": "2027-03-25",
+   "local": "Parque de Exposições, BR-471, km 161",
+   "desc": "25ª edição, com lavouras demonstrativas, animais, agroindústrias e palestras.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.eventseye.com/fairs/f-expoagro-afubra-27630-1.html",
+   "org": [
+    "afubra"
+   ]
+  },
+  {
+   "id": "expogrande",
+   "nome": "Expogrande",
+   "tipo": "expo",
+   "mun": 5002704,
+   "ini": "2027-04-01",
+   "fim": "2027-04-11",
+   "local": "Parque de Exposições Laucídio Coelho",
+   "desc": "87ª edição. A data foi antecipada de maio para abril; calendários antigos ainda trazem 6 a 16 de maio.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://acritica.net/agro/expogrande-2027-nova-data-1-a-11-abril-campo-grande/",
+   "org": [
+    "acrissul"
+   ]
+  },
+  {
+   "id": "expofar",
+   "nome": "Expofar",
+   "tipo": "expo",
+   "mun": 3515400,
+   "ini": "2027-04-03",
+   "fim": "2027-04-11",
+   "local": "",
+   "desc": "Exposição agropecuária de Fartura.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://mapadasfeiras.com.br/feiras/agronegocio"
+  },
+  {
+   "id": "festival-pinhao-cunha",
+   "nome": "Festival do Pinhão de Cunha",
+   "tipo": "festa",
+   "mun": 3513603,
+   "ini": "2027-04-09",
+   "fim": "2027-05-02",
+   "local": "",
+   "desc": "Quatro fins de semana de pratos com pinhão.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.vale360news.com.br/calendario-2027-de-cunha-confirma-festival-do-pinhao-ceramica-queijo-e-acordes-na-serra-veja-datas/",
+   "dias": [
+    "2027-04-09",
+    "2027-04-10",
+    "2027-04-11",
+    "2027-04-16",
+    "2027-04-17",
+    "2027-04-18",
+    "2027-04-23",
+    "2027-04-24",
+    "2027-04-25",
+    "2027-04-30",
+    "2027-05-01",
+    "2027-05-02"
+   ],
+   "org": [
+    "pref-cunha"
+   ]
+  },
+  {
+   "id": "parecis-superagro",
+   "nome": "Parecis SuperAgro",
+   "tipo": "feira",
+   "mun": 5102637,
+   "ini": "2027-04-14",
+   "fim": "2027-04-16",
+   "local": "",
+   "desc": "18ª edição da feira no Chapadão do Parecis.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://mapadasfeiras.com.br/feiras/agronegocio",
+   "org": [
+    "srcnp"
+   ]
+  },
+  {
+   "id": "norte-show",
+   "nome": "Norte Show",
+   "tipo": "feira",
+   "mun": 5107909,
+   "ini": "2027-04-20",
+   "fim": "2027-04-23",
+   "local": "",
+   "desc": "Feira de tecnologia e negócios do norte mato-grossense.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.coisasdaroca.com/feiras-agropecuarias/norte-show-2027-tera-tecnologia-maquinas-e-solucoes-para-o-campo.html",
+   "org": [
+    "acrinorte"
+   ]
+  },
+  {
+   "id": "festa-colonia-gramado",
+   "nome": "Festa da Colônia de Gramado",
+   "tipo": "festa",
+   "mun": 4309100,
+   "ini": "2027-04-30",
+   "fim": "2027-05-30",
+   "local": "Expogramado",
+   "desc": "36ª edição, em cinco fins de semana de produtos coloniais e cultura dos imigrantes. Nas duas últimas semanas, de quinta a domingo.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.passeios.org/eventos/festa-da-colonia-gramado-2027/",
+   "org": [
+    "gramadotur"
+   ]
+  },
+  {
+   "id": "expoinga",
+   "nome": "Expoingá",
+   "tipo": "expo",
+   "mun": 4115200,
+   "ini": "2027-05-06",
+   "fim": "2027-05-16",
+   "local": "Parque Internacional de Exposições Francisco Feio Ribeiro",
+   "desc": "53ª edição, com animais, máquinas, palestras e shows.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://portalbrasil.com.br/expoinga-2027-acontece-de-6-a-16-de-maio-em-maringa-e-tera-11-dias-de-feira/",
+   "org": [
+    "srm"
+   ]
+  },
+  {
+   "id": "agrotins",
+   "nome": "Agrotins",
+   "tipo": "feira",
+   "mun": 1721000,
+   "ini": "2027-05-11",
+   "fim": "2027-05-15",
+   "local": "Parque Agrotecnológico Mauro Mendanha",
+   "desc": "Feira de tecnologia agropecuária do Tocantins.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://www.feirasindustriais.com.br/noticias?start=400",
+   "site": "https://agrotins.to.gov.br/",
+   "org": [
+    "seagro"
+   ]
+  },
+  {
+   "id": "festa-pinhao-lages",
+   "nome": "Festa Nacional do Pinhão",
+   "tipo": "festa",
+   "mun": 4209300,
+   "ini": "2027-05-14",
+   "fim": "2027-05-30",
+   "local": "",
+   "desc": "37ª edição da festa da Serra Catarinense.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://scc10.com.br/cidades/lages-registra-marcas-da-festa-do-pinhao-nos-260-anos/",
+   "org": [
+    "pref-lages"
+   ]
+  },
+  {
+   "id": "agrobalsas",
+   "nome": "Agrobalsas",
+   "tipo": "feira",
+   "mun": 2101400,
+   "ini": "2027-05-17",
+   "fim": "2027-05-22",
+   "local": "Fazenda Sol Nascente",
+   "desc": "Feira agrícola do sul do Maranhão.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://revistadeagronegocios.com.br/feira-23a-agrobalsas-data-17-a-22-de-maio-de-2027/"
+  },
+  {
+   "id": "showtec",
+   "nome": "Showtec",
+   "tipo": "feira",
+   "mun": 5005400,
+   "ini": "2027-05-18",
+   "fim": "2027-05-20",
+   "local": "Fundação MS, Estrada da Usina Velha, km 2",
+   "desc": "30ª edição, com a Trincheira Show, voltada à análise do solo e das raízes.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.fundacaoms.org.br/showtec/",
+   "site": "https://www.fundacaoms.org.br/showtec/",
+   "org": [
+    "fund-ms"
+   ]
+  },
+  {
+   "id": "fenavinho",
+   "nome": "ExpoBento e Fenavinho",
+   "tipo": "festa",
+   "mun": 4302105,
+   "ini": "2027-05-27",
+   "fim": "2027-06-06",
+   "local": "Fundaparque",
+   "desc": "35ª ExpoBento e 22ª Festa Nacional do Vinho, que completa 60 anos da primeira edição.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://serranossa.com.br/expobento-fenavinho-diretorias-2027"
+  },
+  {
+   "id": "hortitec",
+   "nome": "Hortitec",
+   "tipo": "feira",
+   "mun": 3519055,
+   "ini": "2027-06-22",
+   "fim": "2027-06-24",
+   "local": "Parque da Expoflora",
+   "desc": "Exposição técnica de horticultura e cultivo protegido.",
+   "preco": null,
+   "conf": false,
+   "fonte": "https://www.expofinder.com/en/detail/K3ozRcSo"
+  },
+  {
+   "id": "festival-queijo-cunha",
+   "nome": "Festival do Queijo de Cunha",
+   "tipo": "festa",
+   "mun": 3513603,
+   "ini": "2027-08-27",
+   "fim": "2027-08-29",
+   "local": "",
+   "desc": "7ª edição, com produtores de queijo da serra.",
+   "preco": null,
+   "conf": true,
+   "fonte": "https://www.vale360news.com.br/calendario-2027-de-cunha-confirma-festival-do-pinhao-ceramica-queijo-e-acordes-na-serra-veja-datas/",
+   "org": [
+    "pref-cunha"
+   ]
+  },
+  {
+   "id": "exemplo-festa-colheita",
+   "nome": "Festa da Colheita",
+   "tipo": "festa",
+   "mun": 5208905,
+   "rel": [
+    -1,
+    3
+   ],
+   "local": "Parque de exposições",
+   "desc": "Evento fictício, sempre em andamento, para você testar programação, preços, inscrição, transmissão e conversa.",
+   "preco": 20,
+   "vagas": 1500,
+   "aoVivo": true,
+   "conf": true,
+   "demo": true,
+   "prog": [
+    {
+     "d": 0,
+     "h": "08:00",
+     "t": "Abertura dos portões e café da roça",
+     "x": false
+    },
+    {
+     "d": 4,
+     "h": "18:00",
+     "t": "Bênção das sementes e encerramento",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "exemplo-vaquejada",
+   "nome": "Vaquejada do Sertão",
+   "tipo": "vaquejada",
+   "mun": 2930501,
+   "rel": [
+    33,
+    35
+   ],
+   "local": "Parque de vaquejada",
+   "desc": "Evento fictício e futuro, para testar vagas e inscrição de competidores.",
+   "preco": 35,
+   "vagas": 400,
+   "conf": true,
+   "demo": true,
+   "prog": [
+    {
+     "d": 0,
+     "h": "07:00",
+     "t": "Conferência veterinária dos animais",
+     "x": false
+    },
+    {
+     "d": 1,
+     "h": "09:00",
+     "t": "Classificatórias",
+     "x": true
+    },
+    {
+     "d": 2,
+     "h": "16:00",
+     "t": "Final e premiação",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "orgs": [
+  {
+   "id": "coopavel",
+   "nome": "Coopavel Cooperativa Agroindustrial",
+   "classe": "cooperativa",
+   "fonte": "https://feedfood.com.br/show-rural-coopavel-prepara-edicao-de-2027-com-600-expositores/",
+   "site": "https://showrural.com.br/",
+   "nota": ""
+  },
+  {
+   "id": "cotrijal",
+   "nome": "Cotrijal",
+   "classe": "cooperativa",
+   "fonte": "",
+   "site": "",
+   "nota": "nome"
+  },
+  {
+   "id": "comigo",
+   "nome": "Cooperativa Comigo",
+   "classe": "cooperativa",
+   "fonte": "",
+   "site": "",
+   "nota": "nome"
+  },
+  {
+   "id": "cooperitaipu",
+   "nome": "Cooperitaipu",
+   "classe": "cooperativa",
+   "fonte": "https://itaipururalshow.com.br/",
+   "site": "https://itaipururalshow.com.br/",
+   "nota": ""
+  },
+  {
+   "id": "coopa-df",
+   "nome": "Coopa-DF",
+   "classe": "cooperativa",
+   "fonte": "https://www.agrolink.com.br/eventos/agrobrasilia-2024",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "cotricampo-org",
+   "nome": "Cotricampo",
+   "classe": "cooperativa",
+   "fonte": "",
+   "site": "",
+   "nota": "nome"
+  },
+  {
+   "id": "informa",
+   "nome": "Informa Markets",
+   "classe": "promotora",
+   "fonte": "https://www.agrishow.com.br/en/visit/frequently-questions/",
+   "site": "https://www.agrishow.com.br/",
+   "nota": "Realização: Abag, Abimaq, Anda, Faesp e SRB."
+  },
+  {
+   "id": "fiera",
+   "nome": "Fiera Milano Brasil",
+   "classe": "promotora",
+   "fonte": "https://ifema.es/fruit-attraction-sao-paulo/",
+   "site": "https://ifema.es/fruit-attraction-sao-paulo/",
+   "nota": ""
+  },
+  {
+   "id": "ifema",
+   "nome": "Ifema Madrid",
+   "classe": "promotora",
+   "fonte": "https://ifema.es/fruit-attraction-sao-paulo/",
+   "site": "https://ifema.es/fruit-attraction-sao-paulo/",
+   "nota": ""
+  },
+  {
+   "id": "rx",
+   "nome": "RX Brasil",
+   "classe": "promotora",
+   "fonte": "https://rxglobal.com/sustainable-fenasucro-agrocana-trade-show-will-be-powered-100-clean-energy",
+   "site": "https://www.fenasucro.com.br/",
+   "nota": "Realização com o CEISE Br."
+  },
+  {
+   "id": "cnv",
+   "nome": "Circuito Nacional de Vaquejada (CNV)",
+   "classe": "promotora",
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027",
+   "site": "https://cnvaquejada.com.br/",
+   "nota": ""
+  },
+  {
+   "id": "acrissul",
+   "nome": "Acrissul, criadores de Mato Grosso do Sul",
+   "classe": "associacao",
+   "fonte": "https://correiodoestado.com.br/economia/acrissul-divulga-datas-da-realizacao-da-expogrande-2027-confira/471254/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "abcz",
+   "nome": "ABCZ, Associação Brasileira dos Criadores de Zebu",
+   "classe": "associacao",
+   "fonte": "https://diariodocomercio.com.br/agronegocio/xpozebu-2026-faturamento-expansao/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "aiba",
+   "nome": "Aiba, Agricultores e Irrigantes da Bahia",
+   "classe": "associacao",
+   "fonte": "https://atarde.com.br/agro/bahia-farm-show-festeja-conquistas-do-oeste-do-estado-1316942",
+   "site": "https://bahiafarmshow.com.br/",
+   "nota": "Apoio da Abapa e da Fundação Bahia."
+  },
+  {
+   "id": "abqm",
+   "nome": "ABQM, criadores de Quarto de Milha",
+   "classe": "associacao",
+   "fonte": "https://cavalus.com.br/modalidades/vaquejada/vaquejada-calendario-abqm/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "acrinorte",
+   "nome": "Acrinorte, criadores do norte de Mato Grosso",
+   "classe": "associacao",
+   "fonte": "https://safras.com.br/?p=84573",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "afubra",
+   "nome": "Afubra",
+   "classe": "associacao",
+   "fonte": "",
+   "site": "",
+   "nota": "nome"
+  },
+  {
+   "id": "independentes",
+   "nome": "Os Independentes",
+   "classe": "associacao",
+   "fonte": "https://www.promoview.com.br/calendario-de-eventos-2027-feiras-festivais/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "cca",
+   "nome": "Clube dos Cavaleiros de Americana",
+   "classe": "associacao",
+   "fonte": "https://abcdoabc.com.br/36a-festa-do-peao-de-americana-comeca-hoje-7/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "srp",
+   "nome": "Sociedade Rural do Paraná",
+   "classe": "sindicato",
+   "fonte": "https://portalradar.com.br/agenda/expolondrina-2027/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "srm",
+   "nome": "Sociedade Rural de Maringá",
+   "classe": "sindicato",
+   "fonte": "https://portalbrasil.com.br/expoinga-2027-acontece-de-6-a-16-de-maio-em-maringa-e-tera-11-dias-de-feira/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "sru",
+   "nome": "Sindicato Rural de Uberlândia",
+   "classe": "sindicato",
+   "fonte": "https://diariodocomercio.com.br/agronegocio/femec-2026-feira-deve-gerar-mais-r-27-bilhoes-novos-negocios/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "sprpm",
+   "nome": "Sindicato dos Produtores Rurais de Patos de Minas",
+   "classe": "sindicato",
+   "fonte": "https://www.agenciaminas.mg.gov.br/noticia/governador-participa-da-62-edicao-da-fenamilho-em-patos-de-minas",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "srcnp",
+   "nome": "Sindicato Rural de Campo Novo do Parecis",
+   "classe": "sindicato",
+   "fonte": "https://mundocoop.com.br/destaque/eventos-agropecuarios-em-2024-destacam-o-cooperativismo-como-protagonista",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "faese",
+   "nome": "Faese, Federação da Agricultura de Sergipe",
+   "classe": "sindicato",
+   "fonte": "https://itabaiana.se.gov.br/noticia/8623/com-apoio-total-da-prefeitura-de-itabaiana-sealba-show-acontece-ate-este-sabado-07-e-torna-a-cidade-serrana-vitrine-para-todo-brasil",
+   "site": "https://sealbashow.com.br/",
+   "nota": "Correalização do Sebrae."
+  },
+  {
+   "id": "fund-rio-verde",
+   "nome": "Fundação Rio Verde",
+   "classe": "fundacao",
+   "fonte": "https://comprerural.com/show-safra-mato-grosso-2026-projeta-lucas-do-rio-verde-como-centro-estrategico-do-agro-brasileiro-mais-de-190-mil-pessoas-devem-participar-do-evento/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "fund-ms",
+   "nome": "Fundação MS",
+   "classe": "fundacao",
+   "fonte": "https://radiocidademaracaju.com.br/noticia/2840275/showtec-2027-inicia-comercializacao-de-espacos-para-a-30-edicao",
+   "site": "https://www.fundacaoms.org.br/showtec/",
+   "nota": ""
+  },
+  {
+   "id": "seapi",
+   "nome": "Governo do Rio Grande do Sul (Seapi)",
+   "classe": "governo",
+   "fonte": "https://www.estado.rs.gov.br/governo-lanca-48-expointer-destacando-o-legado-dos-gauchos-para-a-construcao-do-futuro-do-rio-grande-do-sul",
+   "site": "",
+   "nota": "Copromoção de Farsul, Fetag, Febrac, Ocergs, Simers e Prefeitura de Esteio."
+  },
+  {
+   "id": "seagro",
+   "nome": "Governo do Tocantins (Seagro)",
+   "classe": "governo",
+   "fonte": "https://bico24horas.com.br/estado/governo-do-tocantins-intensifica-preparativos-finais-para-maior-feira-agrotecnologica-da-regiao-norte/",
+   "site": "https://agrotins.to.gov.br/",
+   "nota": ""
+  },
+  {
+   "id": "gramadotur",
+   "nome": "Gramadotur",
+   "classe": "governo",
+   "fonte": "https://jornaldigitalcanela.com.br/festa-da-colonia-de-gramado-tera-cinco-finais-de-semana-e-programacao-ampliada-em-2027/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "pref-lages",
+   "nome": "Prefeitura de Lages",
+   "classe": "governo",
+   "fonte": "https://scc10.com.br/cidades/lages-registra-marcas-da-festa-do-pinhao-nos-260-anos/",
+   "site": "",
+   "nota": ""
+  },
+  {
+   "id": "pref-cunha",
+   "nome": "Prefeitura de Cunha",
+   "classe": "governo",
+   "fonte": "https://www.vale360news.com.br/calendario-2027-de-cunha-confirma-festival-do-pinhao-ceramica-queijo-e-acordes-na-serra-veja-datas/",
+   "site": "",
+   "nota": ""
+  }
+ ],
+ "fontes": [
+  {
+   "host": "calendarioderodeios.com.br",
+   "nome": "Calendário de Rodeios",
+   "classe": "agenda",
+   "desc": "Rodeios e festas do peão por mês e estado",
+   "url": "https://www.calendarioderodeios.com.br/2018/11/calendario-de-rodeio-por-mes.html"
+  },
+  {
+   "host": "cnvaquejada.com.br",
+   "nome": "Circuito Nacional de Vaquejada",
+   "classe": "oficial",
+   "desc": "As 16 etapas de 2027, com parque e cidade",
+   "url": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027"
+  },
+  {
+   "host": "suasenha.com.br",
+   "nome": "Sua Senha",
+   "classe": "agenda",
+   "desc": "Vaquejadas com senha antecipada, sobretudo no Nordeste",
+   "url": "https://www.suasenha.com.br/"
+  },
+  {
+   "host": "passeios.org",
+   "nome": "Passeios.org",
+   "classe": "noticia",
+   "desc": "Guia de feiras agropecuárias e festas típicas",
+   "url": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/"
+  },
+  {
+   "host": "mapadasfeiras.com.br",
+   "nome": "Mapa das Feiras",
+   "classe": "agenda",
+   "desc": "Feiras de agronegócio; datas previstas",
+   "url": "https://mapadasfeiras.com.br/feiras/agronegocio"
+  },
+  {
+   "host": "nfeiras.com",
+   "nome": "nFeiras",
+   "classe": "agenda",
+   "desc": "Feiras agrícolas de negócios no Brasil",
+   "url": "https://www.nfeiras.com/agricola/brasil/"
+  },
+  {
+   "host": "feirasindustriais.com.br",
+   "nome": "Feiras Industriais",
+   "classe": "agenda",
+   "desc": "Calendário de feiras de máquinas e agro",
+   "url": "https://www.feirasindustriais.com.br/noticias?start=400"
+  }
+ ],
+ "monitorar": [
+  {
+   "nome": "AgroAgenda",
+   "url": "https://agroagenda.agr.br/",
+   "desc": "Feiras, congressos e dias de campo em todo o país"
+  },
+  {
+   "nome": "ABVAQ",
+   "url": "https://www.abvaq.com.br/noticias",
+   "desc": "Associação da vaquejada, com circuitos e campeonatos"
+  },
+  {
+   "nome": "Campeonato Brasil de Vaquejada",
+   "url": "https://campeonatopepb.com.br/agendas.html",
+   "desc": "Agenda 2027 das etapas"
+  },
+  {
+   "nome": "Agrolink Eventos",
+   "url": "https://www.agrolink.com.br/eventos/lista/12",
+   "desc": "Eventos técnicos do agronegócio"
+  },
+  {
+   "nome": "Radar Country",
+   "url": "https://radarcountry.com.br/",
+   "desc": "Rodeios e festivais sertanejos"
+  }
+ ],
+ "pendentes": [
+  {
+   "nome": "Rondônia Rural Show Internacional",
+   "mun": 1100122,
+   "nota": "Prevista para a última semana de maio, sem dias definidos.",
+   "fonte": "https://www.passeios.org/eventos/feiras-agropecuarias-2027-calendario-brasil/"
+  },
+  {
+   "nome": "Final do Circuito Nacional de Vaquejada",
+   "mun": null,
+   "nota": "11 e 12 de novembro, em local a anunciar.",
+   "fonte": "https://cnvaquejada.com.br/noticia/20/calendario-oficial-e-definido-da-temporada-2027"
+  }
+ ],
+ "atracoes": [
+  {
+   "id": "exemplo-a1",
+   "ev": "exemplo-festa-colheita",
+   "nome": "Fogão de Lenha da Serra",
+   "cat": "restaurante",
+   "local": "Barraca 12",
+   "desc": "Comida goiana feita no fogão a lenha.",
+   "itens": [
+    {
+     "n": "Arroz com pequi (prato)",
+     "p": 32
+    },
+    {
+     "n": "Empadão goiano",
+     "p": 18
+    },
+    {
+     "n": "Pamonha de sal",
+     "p": 10
+    }
+   ],
+   "prog": [
+    {
+     "d": 0,
+     "h": "11:00",
+     "t": "Almoço no fogão",
+     "x": false
+    },
+    {
+     "d": 1,
+     "h": "11:00",
+     "t": "Almoço no fogão",
+     "x": false
+    },
+    {
+     "d": 2,
+     "h": "11:00",
+     "t": "Oficina de pamonha",
+     "x": false
+    }
+   ]
+  },
+  {
+   "id": "exemplo-a2",
+   "ev": "exemplo-festa-colheita",
+   "nome": "Alambique do Cerrado",
+   "cat": "bebidas",
+   "local": "Barraca 15",
+   "desc": "Cachaças de alambique e sucos do cerrado. Bebida alcoólica só para maiores de 18 anos.",
+   "itens": [
+    {
+     "n": "Dose de cachaça envelhecida",
+     "p": 12
+    },
+    {
+     "n": "Suco de cagaita",
+     "p": 9
+    },
+    {
+     "n": "Degustação guiada (3 doses)",
+     "p": 30
+    }
+   ],
+   "prog": [
+    {
+     "d": 1,
+     "h": "17:00",
+     "t": "Degustação guiada",
+     "x": false
+    }
+   ]
+  },
+  {
+   "id": "exemplo-a3",
+   "ev": "exemplo-festa-colheita",
+   "nome": "Arena de Jogos da Roça",
+   "cat": "jogos",
+   "local": "Gramado sul",
+   "desc": "Provas e brincadeiras para adultos e crianças.",
+   "itens": [
+    {
+     "n": "Pescaria",
+     "p": 5
+    },
+    {
+     "n": "Argola no toco",
+     "p": 8
+    },
+    {
+     "n": "Passaporte família (10 jogos)",
+     "p": 45
+    }
+   ],
+   "prog": [
+    {
+     "d": 1,
+     "h": "14:00",
+     "t": "Corrida de saco",
+     "x": false
+    },
+    {
+     "d": 3,
+     "h": "10:00",
+     "t": "Torneio de truco",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "exemplo-a4",
+   "ev": "exemplo-festa-colheita",
+   "nome": "Palco da Viola",
+   "cat": "espetaculo",
+   "local": "Palco principal",
+   "desc": "Moda de viola, catira e baile.",
+   "itens": [
+    {
+     "n": "Pista",
+     "p": 0
+    },
+    {
+     "n": "Mesa para 4 pessoas",
+     "p": 120
+    }
+   ],
+   "prog": [
+    {
+     "d": 0,
+     "h": "20:00",
+     "t": "Roda de viola",
+     "x": true
+    },
+    {
+     "d": 1,
+     "h": "20:30",
+     "t": "Grupo de catira",
+     "x": true
+    },
+    {
+     "d": 2,
+     "h": "21:00",
+     "t": "Baile sertanejo",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "exemplo-a5",
+   "ev": "exemplo-festa-colheita",
+   "nome": "Feira do Produtor",
+   "cat": "loja",
+   "local": "Pavilhão 1",
+   "desc": "Queijos, doces, mel e artesanato direto de quem faz.",
+   "itens": [
+    {
+     "n": "Queijo curado (kg)",
+     "p": 68
+    },
+    {
+     "n": "Mel silvestre (500 g)",
+     "p": 28
+    },
+    {
+     "n": "Doce de leite",
+     "p": 16
+    }
+   ],
+   "prog": [
+    {
+     "d": 0,
+     "h": "09:00",
+     "t": "Abertura da feira",
+     "x": false
+    },
+    {
+     "d": 3,
+     "h": "15:00",
+     "t": "Concurso de queijos",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "exemplo-a6",
+   "ev": "exemplo-vaquejada",
+   "nome": "Arena da Vaquejada",
+   "cat": "espetaculo",
+   "local": "Pista central",
+   "desc": "Classificatórias, final e premiação.",
+   "itens": [
+    {
+     "n": "Arquibancada",
+     "p": 35
+    },
+    {
+     "n": "Senha de competidor",
+     "p": 250
+    }
+   ],
+   "prog": [
+    {
+     "d": 1,
+     "h": "09:00",
+     "t": "Classificatória amador",
+     "x": true
+    },
+    {
+     "d": 2,
+     "h": "16:00",
+     "t": "Final profissional",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "exemplo-a7",
+   "ev": "exemplo-vaquejada",
+   "nome": "Bode Assado do Velho Chico",
+   "cat": "restaurante",
+   "local": "Praça de alimentação",
+   "desc": "Cozinha sertaneja.",
+   "itens": [
+    {
+     "n": "Bode assado com pirão",
+     "p": 48
+    },
+    {
+     "n": "Baião de dois",
+     "p": 26
+    }
+   ],
+   "prog": [
+    {
+     "d": 0,
+     "h": "12:00",
+     "t": "Almoço",
+     "x": false
+    }
+   ]
+  }
+ ]
+}

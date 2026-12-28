@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Porteira Aberta</title>
+<meta name="claude:search" content="Plataforma de eventos rurais do Brasil: painel interativo com gráficos que filtram, mapa com todos os municípios, calendário, guia de atrações com preços, inscrições, gestão, diretório de organizadores, fontes das datas, conversa com vídeo e assistente de IA. Verde escuro, amarelo trigo e dupla de mascotes caipiras e ícones em voxel 3D. Também serve como agenda de feiras agropecuárias, rodeios e vaquejadas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Agenda, mapa e gestão de eventos rurais em todos os municípios do Brasil.">
+<meta name="theme-color" content="#1d1147">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-512.png">
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fredoka:wght@700&family=Rokkitt:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a12);--ink:light-dark(#14271c,#eef3e4);--soft:light-dark(#54645a,#a9b8a9);--line:light-dark(#d9e0d5,#2a4032);--card:light-dark(#f3f6ec,#13281c);--mata:light-dark(#0e4a2e,#07331f);--trigo:#f5cd55;--terra:light-dark(#c2371f,#ff8464);--mapa:light-dark(#f2cf63,#cfa93f);--ponto:rgba(94,58,8,.5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-contraste]{--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--soft:light-dark(#1c1c1c,#f2f2f2);--line:light-dark(#000,#fff);--card:light-dark(#fff,#000);--mata:#00331c;--terra:light-dark(#9c1500,#ffb199)}
+:root[data-contraste] :is(.at,.ev,.kp button,.num div,.vz,.mn>*,#msgs,.mes button,.ano button,.bal){outline:2px solid var(--line);outline-offset:-2px}:root[data-contraste] a:not(nav a,.b,.mn a){text-decoration:underline}
+:root[data-calmo] *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+*{box-sizing:border-box;min-width:0}html{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+h1,h2,h3{font-family:Rokkitt,Georgia,serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:1.875rem}h3{font-size:1.3125rem}p{margin:0}
+.w{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+input,select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:9px 11px}textarea{min-height:90px}input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--terra)}
+main:focus,h2[tabindex]:focus{outline:none}:focus-visible{outline:3px solid var(--terra);outline-offset:2px}a{color:inherit}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:var(--bg);font-weight:600;text-decoration:none}
+.b.p{background:light-dark(#c2371f,#d94a2f);border-color:transparent;color:#fff}.b.s{border:0;background:none;padding-inline:8px;text-decoration:underline;text-underline-offset:3px}
+.r{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.m{color:var(--soft);font-size:0.875rem}.vz{padding:26px 18px;background:var(--card);border-radius:8px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:4px;scrollbar-width:none}.chips button{flex:none;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:22px;padding:6px 14px;font-weight:600;font-size:0.875rem}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:7px}
+.ev{display:grid;grid-template-columns:70px 1fr auto;align-items:stretch;width:100%;padding:0;text-align:left;border:0;border-radius:8px;overflow:hidden;background:var(--card)}.ev>span:first-child{background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:0.875rem;line-height:1.15;padding:8px 4px;text-align:center}.ev b{font:800 1.875rem/1 Rokkitt,serif}.ev>.vx{align-self:center;margin-right:10px}.ev>span+span{padding:11px 14px;display:grid;gap:2px}.ev strong{font:800 1.25rem/1.12 Rokkitt,serif}.ev:hover strong{text-decoration:underline}
+.lista{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.tag{display:inline-block;font-size:0.8125rem;font-weight:700;padding:1px 8px;border-radius:4px;background:var(--trigo);color:#3a2700;justify-self:start}
+section[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.pula{position:absolute;left:-999px;top:8px;z-index:30;background:var(--trigo);color:#2b1c00;padding:12px 18px;border-radius:6px;font-weight:700}.pula:focus{left:12px}
+.vx{flex:none;object-fit:contain;vertical-align:middle}h2:has(>.vx),h3.grp:has(>.vx){display:flex;align-items:center;gap:10px}h2 .vx{margin:-6px 0}.kp button{align-content:center}#ialog{margin-top:14px}h3 .vx{margin:-6px 4px -4px 0}.vz{display:flex;gap:16px;align-items:center}.vx.fl{float:right;margin:-4px -4px 4px 10px}
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-5px}
+header{background:#1d1147;color:#fff}header>.w{display:flex;gap:12px;align-items:center;padding-block:12px}header h1{text-transform:lowercase;font-family:Fredoka,Figtree,sans-serif;font-weight:700;font-size:1.875rem}header p{font-size:0.9375rem;color:#dcd6f5;line-height:1.3}.logo{width:66px;height:66px;flex:none}.bconta{font-weight:700}.bconta+.hb{margin-left:0}.bconta.larga{width:auto!important;border-radius:23px!important;padding:0 16px}#c-erro{color:var(--terra);font-weight:600}#c-erro:empty{display:none}.hb{margin-left:auto;width:46px;height:46px;flex:none;border-radius:50%;border:1px solid #ffffff60;background:none;color:#fff;display:grid;place-items:center}
+nav{position:fixed;inset:auto 0 0;z-index:5;background:#1d1147;border-top:1px solid #ffffff30}nav .w{display:flex;padding:0}nav a{flex:1;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#dcd6f5;text-decoration:none;font-size:0.8125rem;font-weight:600}nav a[aria-current]{color:#2b1c00;background:var(--trigo)}nav .so-g{display:none}
+@media(min-width:900px){body{padding-bottom:0}nav{position:static}nav .w{padding-inline:max(12px,2.4vw);flex-wrap:wrap}nav a{flex:none;flex-direction:row;padding:0 12px;min-height:46px;font-size:0.9375rem;gap:7px}nav .so-g{display:flex}nav .so-p{display:none}}
+#aviso{background:var(--trigo);color:#3a2700;padding:8px 0;font-size:0.875rem}#aviso[hidden]{display:none}
+#filtros{padding-block:12px 6px;display:grid;gap:8px}#filtros .f{display:grid;grid-template-columns:1fr 92px;gap:8px;position:relative}
+#ativos{font-size:0.875rem;min-height:0}#ativos:empty{display:none}#ativos button{border:0;border-radius:6px;background:var(--trigo);color:#2b1c00;font-weight:700;min-height:36px;padding:4px 10px;display:inline-flex;align-items:center;gap:6px}#ativos .ic{width:16px;height:16px}
+.sug{position:absolute;z-index:6;top:calc(100% + 2px);left:0;right:0;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px #0004;max-height:290px;overflow:auto}.sug:empty{display:none}.sug button{display:block;width:100%;min-height:44px;text-align:left;border:0;background:none;padding:8px 12px}.sug button:hover{background:var(--card)}
+</style>
+<a class="pula" href="#conteudo" id="pula">Ir para o conteúdo</a>
+<header><div class="w"><img class="logo" src="mascote.webp" width="66" height="66" alt=""><div><h1>Porteira Aberta</h1><p id="resumo">Eventos rurais em todos os municípios do Brasil</p></div><button class="hb" data-a="acesso" aria-label="Acessibilidade"><svg class="ic" data-i="accessibility"></svg></button></div>
+<nav aria-label="Principal"><div class="w"><a href="#painel" class=""><img class="vx" src="v/painel.webp" width="30" height="30" alt="">Painel</a><a href="#mapa" class=""><img class="vx" src="v/mapa.webp" width="30" height="30" alt="">Mapa</a><a href="#calendario" class=""><img class="vx" src="v/calendario.webp" width="30" height="30" alt="">Calendário</a><a href="#guia" class=""><img class="vx" src="v/guia.webp" width="30" height="30" alt="">Guia</a><a href="#organizadores" class="so-g"><img class="vx" src="v/organizadores.webp" width="30" height="30" alt="">Organizadores</a><a href="#fontes" class="so-g"><img class="vx" src="v/fontes.webp" width="30" height="30" alt="">Fontes</a><a href="#agenda" class="so-g"><img class="vx" src="v/agenda.webp" width="30" height="30" alt="">Inscrições</a><a href="#gestao" class="so-g"><img class="vx" src="v/gestao.webp" width="30" height="30" alt="">Gestão</a><a href="#assistente" class="so-g"><img class="vx" src="v/assistente.webp" width="30" height="30" alt="">Assistente</a><a href="#mais" class="so-p"><img class="vx" src="v/mais.webp" width="30" height="30" alt="">Mais</a></div></nav></header>
+<div id="aviso" hidden><div class="w"></div></div>
+<div id="filtros" class="w"><div class="f"><input id="q" type="search" placeholder="Buscar evento ou município" aria-label="Buscar evento ou município" autocomplete="off"><select id="uf" aria-label="Estado"></select><div class="sug" id="sug"></div></div><div class="chips" id="tipos" role="group" aria-label="Tipo de evento"></div><div class="r" id="ativos" aria-live="polite"></div></div>
+<main id="conteudo" tabindex="-1">
+<style>
+#v-mapa .g{display:grid}#mp{position:relative;background:var(--mata);height:min(48vh,560px)}#cv{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}#mp .z{position:absolute;right:12px;top:12px;display:grid;gap:6px}#mp .z button{width:44px;height:44px;border:0;border-radius:6px;background:#fff;color:#14271c;font-weight:700;font-size:1.25rem}#mp .z button:last-child{font-size:0.8125rem}#carg{position:absolute;left:16px;bottom:10px;color:#fff;font-size:0.875rem;pointer-events:none;right:16px}
+#painel{padding:18px max(16px,3vw) 40px;display:grid;gap:10px;align-content:start}
+@media(min-width:900px){#v-mapa .g{grid-template-columns:1.25fr 1fr;height:calc(100vh - 262px);min-height:540px}#mp{height:100%}#painel{overflow:auto;padding:20px 24px}}
+</style>
+<style>
+#v-painel{padding-block:14px 50px}.kp{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.kp button{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;text-align:left;border:0;border-radius:8px;background:var(--card);padding:12px 14px;min-height:78px}.kp .vx{grid-row:1/3;margin-left:-4px}.kp .duo{grid-row:1/3;grid-column:2;width:200px;align-self:end;margin:-30px 0 -12px}.kp b{font:800 2rem/1 Rokkitt,serif}.kp span{font-size:0.875rem;color:var(--soft);line-height:1.25}.kp{padding-top:14px}.kp button:first-child{grid-column:1/-1;background:linear-gradient(120deg,#7b3cf5,#d13aa8 60%,#ff8a3c);color:#fff;grid-template-columns:1fr 200px;padding-right:8px;min-height:138px}.kp button:first-child b{align-self:end}.kp button:first-child span{align-self:start}.kp button:first-child span{color:#fff;font-size:1rem;font-weight:600}.kp button:first-child b{font-size:2.875rem}
+@media(min-width:860px){.kp{grid-template-columns:1.7fr repeat(4,1fr)}.kp button:first-child{grid-column:auto}}
+.gr{display:grid;gap:30px;margin-top:28px}@media(min-width:860px){.gr{grid-template-columns:1fr 1fr;gap:34px 44px}.gr .tt{grid-column:1/-1}}
+.gm{display:flex;align-items:flex-end;gap:4px;height:210px;margin-top:12px}.gm button{flex:1;height:100%;border:0;background:none;padding:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;font-size:0.8125rem;font-weight:600}.gm i{display:block;width:100%;background:light-dark(#0e4a2e,#f5cd55);border-radius:4px 4px 0 0;min-height:3px}.gm button:hover i,.gb button:hover i{filter:brightness(1.25)}.gm [aria-pressed=true] i,.gb [aria-pressed=true] i{background:var(--terra)}
+.gb{display:grid;gap:2px;margin-top:10px}.gb button{display:grid;grid-template-columns:minmax(0,170px) 1fr 30px;gap:10px;align-items:center;min-height:44px;border:0;background:none;padding:0;text-align:left;font-size:0.9375rem;line-height:1.2}.gb button>span:first-child{display:flex;gap:8px;align-items:center}.gb i{display:block;height:20px;border-radius:0 4px 4px 0;background:light-dark(var(--c,#0e4a2e),color-mix(in srgb,var(--c,#f5cd55) 60%,#fff));min-width:3px}.gb b{text-align:right}.gb [aria-pressed=true]{font-weight:700}
+.mn{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px;margin-top:14px}.mn a,.mn button{display:grid;gap:8px;align-content:center;justify-items:start;min-height:104px;border:0;border-radius:8px;background:var(--card);padding:16px;text-decoration:none;font-weight:700;text-align:left}.mn .ic{width:32px;height:32px;color:var(--terra)}
+.cv{background:var(--trigo);color:#2b1c00;border-radius:8px;padding:14px;margin-bottom:12px}
+.og{border-top:1px solid var(--line);padding-block:16px;display:grid;gap:8px}.og h3{display:flex;gap:8px;align-items:center}
+.bal{max-width:72ch;overflow-wrap:anywhere;white-space:pre-wrap;padding:14px 16px;border-radius:10px;background:var(--card);margin-top:12px}.bal.eu{background:light-dark(#dcebd3,#1f4a31);margin-left:auto;width:fit-content}.bal button{display:inline;border:0;background:none;color:var(--terra);text-decoration:underline;font-weight:700;padding:0;text-align:left}
+#fia{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:14px}
+</style>
+<section id="v-painel" class="w"></section>
+<section id="v-mapa" hidden><div class="g"><div id="mp"><canvas id="cv" tabindex="0" role="application" aria-label="Mapa do Brasil. Setas movem, mais e menos aproximam. A lista ao lado traz os mesmos eventos."></canvas><div class="z"><button data-a="zoom" data-v="1.7" aria-label="Aproximar">+</button><button data-a="zoom" data-v="0.6" aria-label="Afastar">−</button><button data-a="brasil">Tudo</button></div><div id="carg">Carregando municípios…</div></div><div id="painel"></div></div></section>
+<style>
+.ano{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-block:12px}.ano button{min-height:50px;border:0;border-radius:6px;background:var(--card);font-weight:600;line-height:1.15;padding:4px}.ano small{display:block;font-size:0.8125rem;color:var(--soft)}.ano [aria-pressed=true]{background:var(--mata);color:#fff}.ano [aria-pressed=true] small{color:#d7e6d4}
+@media(min-width:760px){.ano{grid-template-columns:repeat(12,1fr)}}
+.mes{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.mes>span{text-align:center;font-size:0.8125rem;color:var(--soft)}.mes button{min-height:58px;border:0;border-radius:5px;background:var(--card);padding:5px;text-align:left;display:flex;flex-direction:column;gap:3px;overflow:hidden;font-weight:600}.mes .hj{box-shadow:inset 0 0 0 2px var(--terra)}.mes [aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-3px}.mes i{display:block;width:100%;min-height:7px;border-radius:3px;background:var(--c);color:#fff;font:600 0.8125rem/1.3 Figtree,sans-serif;overflow:hidden;white-space:nowrap;text-indent:-999px}
+@media(min-width:760px){.mes button{min-height:104px}.mes i{text-indent:0;padding:1px 6px;text-overflow:ellipsis}}
+.v,#v-cal,#v-guia,#v-agenda,#v-gestao,#v-ev{padding-block:18px 50px}
+</style>
+<section id="v-cal" class="w" hidden></section>
+<style>
+.at{background:var(--card);border-radius:8px;padding:16px;display:grid;gap:10px;align-content:start}.at ul{list-style:none;margin:0;padding:0}.at li{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:6px 0}.at li b{white-space:nowrap}
+.qt{display:flex;align-items:center;gap:4px;flex:none}.qt button{width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:6px;font-weight:700}.qt span{min-width:22px;text-align:center}
+.grp{margin-top:26px;margin-bottom:10px}
+</style>
+<section id="v-guia" class="w" hidden></section>
+<section id="v-agenda" class="w" hidden></section>
+<style>
+.pn{border-top:3px solid var(--ink);padding-block:16px 26px;display:grid;gap:14px}.num{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.num div{background:var(--card);border-radius:8px;padding:12px}.num b{display:block;font:800 2rem/1 Rokkitt,serif}
+.bar{display:grid;grid-template-columns:120px 1fr 34px;gap:10px;align-items:center;font-size:0.9375rem}.bar i{height:18px;border-radius:3px;background:var(--terra);display:block}
+</style>
+<section id="v-gestao" class="w" hidden></section>
+<section id="v-org" class="w v" hidden></section>
+<section id="v-fontes" class="w v" hidden></section>
+<section id="v-ia" class="w v" hidden><h2 tabindex="-1"><img class="vx" src="v/assistente.webp" width="56" height="56" alt=""> Assistente de eventos</h2><p class="m" style="margin-top:6px">Usa o Claude da sua própria conta, com sua autorização. Não pede chave nem senha e consome o seu limite de uso. Confira datas na fonte.</p><div id="ialog" aria-live="polite"></div><div class="chips" id="iasug" style="margin-top:12px"></div><form id="fia"><input id="iatxt" maxlength="600" aria-label="Pergunta ao assistente" placeholder="Ex.: rodeios em SP em junho" autocomplete="off"><button class="b p" id="iab">Perguntar</button></form></section>
+<section id="v-mais" class="w v" hidden></section>
+<style>
+.capa>.vx{position:absolute;right:14px;top:10px;filter:drop-shadow(0 6px 8px #0005)}.capa{position:relative;background:var(--c);color:#fff;border-radius:10px;padding:clamp(18px,4vw,40px);display:grid;gap:10px;margin-top:8px}.capa h2{font-size:clamp(2.125rem,7vw,3.25rem)}.capa p{max-width:62ch}.capa>p:first-of-type{padding-right:130px;min-height:74px}.capa .b{color:var(--ink);border:0}
+.abas{position:static;margin-block:14px}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0 0 16px}.dl dt{color:var(--soft)}.dl dd{margin:0;overflow-wrap:anywhere}
+.pr{display:grid;grid-template-columns:58px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.pr b{font:800 1.25rem Rokkitt,serif}
+.tela{background:#0a1610;color:#fff;border-radius:10px;min-height:250px;display:grid;place-content:center;justify-items:center;gap:12px;padding:24px;text-align:center}.tela .m{color:#b9c9ba}.ar{background:#d42a17;color:#fff;font-weight:700;padding:3px 12px;border-radius:4px}
+.dois{display:grid;gap:20px}@media(min-width:860px){.dois{grid-template-columns:1.2fr 1fr}}
+#msgs{height:320px;overflow:auto;background:var(--card);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:12px}.ms p{overflow-wrap:anywhere}.ms.eu{align-self:flex-end;background:light-dark(#dcebd3,#1f4a31);padding:8px 12px;border-radius:8px}.ms small{color:var(--soft)}.ms button{border:0;background:none;text-decoration:underline;font-size:0.8125rem;color:var(--soft);min-height:28px}
+#fchat{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:8px}
+dialog{border:0;border-radius:12px;width:min(640px,100%);max-height:92vh;padding:0;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#04140cb0}dialog form{padding:20px;display:grid;gap:14px}dialog label{display:grid;gap:4px;font-weight:600;font-size:0.9375rem}dialog label.ck{display:flex;align-items:center;gap:10px}.d2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ln{display:grid;gap:6px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}.ln.i{grid-template-columns:1fr 92px 44px}.ln.p{grid-template-columns:1fr 104px 44px}.ln.p .t{grid-column:1/-1;grid-row:2}.ln.p label{grid-column:1/-1}.ln>button{border:1px solid var(--line);background:none;border-radius:6px}fieldset{border:0;padding:0;margin:0}legend{font:800 1.25rem Rokkitt,serif;padding:0 0 6px}.pe{position:sticky;bottom:0;background:var(--bg);padding-block:10px;border-top:1px solid var(--line)}
+#toast{position:fixed;z-index:20;left:50%;translate:-50% 0;bottom:84px;background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:8px;max-width:90vw}#toast:empty{display:none}
+</style>
+<section id="v-ev" class="w" hidden></section>
+</main>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="icones.js"></script>
+<script src="conta.js"></script>
+<script src="app.js"></script>
+</body></html>
