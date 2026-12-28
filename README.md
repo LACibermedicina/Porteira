@@ -22,7 +22,7 @@ sudo EMAIL=seu@email bash deploy/instalar.sh
 O `EMAIL` vai para a Let's Encrypt, que emite o certificado. Ao rodar o instalador, você aceita os termos dela.
 Se outro site já usa esse subdomínio, ou se a web é atendida por outro proxy, o instalador para sem alterar nada nele. Veja `deploy/PROXY.md`.
 
-Para atualizar: `cd /opt/porteira && sudo git pull && sudo bash deploy/instalar.sh`
+Para atualizar: `sudo bash /opt/porteira/deploy/atualizar.sh`. Roda em segundo plano, então o terminal pode fechar. Para ver o resultado, repita com `ver` no final.
 
 ## Instalar pelo GitHub, sem terminal
 
